@@ -1,0 +1,46 @@
+body{
+    margin:0;
+    font-family: sans-serif;
+    background-color: blue;
+    overflow: hidden;
+    cursor:pointer;
+}
+
+.guide{
+
+   display:flex;
+   justify-content: center;
+   align-items: center;
+   height:100vh; 
+
+}
+
+.container{
+
+    margin-left: 40px;
+}
+
+
+p{
+   
+   font-size: 15px;
+   color:white;
+   margin-left: -16px;
+
+}
+
+.inside{
+     display:flex;
+     justify-content: center;
+     align-items: center; 
+     width:100px;
+     height:100px;
+     border:1px solid white;
+     color:white;
+}
+
+
+h3{
+    margin:0;
+    font-size: 20px;
+}
